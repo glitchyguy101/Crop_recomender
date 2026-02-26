@@ -3,7 +3,7 @@ import pickle
 import random
 
 # Load your model
-model = pickle.load(open('crop_recomend.pkl', 'rb'))
+model = pickle.load(open('crop_recomend1.pkl', 'rb'))
 #API_KEY = "your_openweathermap_api_key_here"
 
 st.title("🌾 Smart Agri-Advisor")
